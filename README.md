@@ -1127,6 +1127,21 @@ Environments are listed alphabetically.
         </ul>
       </td>
     </tr>
+    <tr>
+      <td width='50%' align='center'>
+      </td>
+      <td width='50%'>
+        <a href='https://github.com/VirusHacks/parkinson-disease'>MotorAssistEnv</a>
+        <ul>
+          <li>
+            Biophysically calibrated closed-loop Deep Brain Stimulation (Parkinson's disease) RL benchmark with Gymnasium and OpenEnv interfaces.
+          </li>
+          <li>
+            10 tasks across a difficulty ladder (easy, medium, hard, plus 7 clinical transfer scenarios) with a 9-component safety-aware grader.
+          </li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
 
